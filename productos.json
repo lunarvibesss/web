@@ -1,0 +1,9 @@
+{
+  "productos": [
+    {
+      "titulo": "Prueba",
+      "precio": "12",
+      "imagen": "imagenes/captura-de-pantalla-2026-02-05-202215.png"
+    }
+  ]
+}
