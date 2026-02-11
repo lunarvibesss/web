@@ -1,9 +1,97 @@
 {
   "productos": [
     {
-      "titulo": "Prueba",
-      "precio": "12",
-      "imagen": "imagenes/captura-de-pantalla-2026-02-05-202215.png"
-    }
+      "titulo": "1",
+      "precio": "1",
+      "imagen": "imagenes/1.jpg"
+    },
+    {
+      "titulo": "2",
+      "precio": "1,50",
+      "imagen": "imagenes/2.jpg"
+    },
+    {
+      "titulo": "3",
+      "imagen": "imagenes/3.jpg",
+      "precio": "1"
+    },
+    {
+      "titulo": "4",
+      "imagen": "imagenes/4.jpg",
+      "precio": "1"
+    },
+    {
+      "titulo": "5",
+      "imagen": "imagenes/5.jpg",
+      "precio": "1"
+    },
+    {
+      "titulo": "6",
+      "imagen": "imagenes/6.jpg",
+      "precio": "1"
+    },
+    {
+      "titulo": "7",
+      "imagen": "imagenes/7.jpg",
+      "precio": "1"
+    },
+    {
+      "titulo": "8",
+      "imagen": "imagenes/8.jpg",
+      "precio": "1"
+    },
+    { "titulo": "9", 
+      "precio": "1", 
+      "imagen": "imagenes/9.jpg" 
+    },
+    { "titulo": "10", 
+      "precio": "1", 
+      "imagen": "imagenes/10.jpg" },
+    { "titulo": "11", "precio": "1", "imagen": "imagenes/11.jpg" },
+    { "titulo": "12", "precio": "1", "imagen": "imagenes/12.jpg" },
+    { "titulo": "13", "precio": "1", "imagen": "imagenes/13.jpg" },
+    { "titulo": "14", "precio": "1", "imagen": "imagenes/14.jpg" },
+    { "titulo": "15", "precio": "1", "imagen": "imagenes/15.jpg" },
+    { "titulo": "16", "precio": "1", "imagen": "imagenes/16.jpg" },
+    { "titulo": "17", "precio": "1", "imagen": "imagenes/17.jpg" },
+    { "titulo": "18", "precio": "1", "imagen": "imagenes/18.jpg" },
+    { "titulo": "19", "precio": "1", "imagen": "imagenes/19.jpg" },
+    { "titulo": "20", "precio": "1", "imagen": "imagenes/20.jpg" },
+    { "titulo": "21", "precio": "1", "imagen": "imagenes/21.jpg" },
+    { "titulo": "22", "precio": "1", "imagen": "imagenes/22.jpg" },
+    { "titulo": "23", "precio": "1", "imagen": "imagenes/23.jpg" },
+    { "titulo": "24", "precio": "1", "imagen": "imagenes/24.jpg" },
+    { "titulo": "25", "precio": "1", "imagen": "imagenes/25.jpg" },
+    { "titulo": "26", "precio": "1", "imagen": "imagenes/26.jpg" },
+    { "titulo": "27", "precio": "1", "imagen": "imagenes/27.jpg" },
+    { "titulo": "28", "precio": "1", "imagen": "imagenes/28.jpg" },
+    { "titulo": "29", "precio": "1", "imagen": "imagenes/29.jpg" },
+    { "titulo": "30", "precio": "1", "imagen": "imagenes/30.jpg" },
+    { "titulo": "31", "precio": "1", "imagen": "imagenes/31.jpg" },
+    { "titulo": "32", "precio": "1", "imagen": "imagenes/32.jpg" },
+    { "titulo": "33", "precio": "1", "imagen": "imagenes/33.jpg" },
+    { "titulo": "34", "precio": "1", "imagen": "imagenes/34.jpg" },
+    { "titulo": "35", "precio": "1", "imagen": "imagenes/35.jpg" },
+    { "titulo": "36", "precio": "1", "imagen": "imagenes/36.jpg" },
+    { "titulo": "37", "precio": "1", "imagen": "imagenes/37.jpg" },
+    { "titulo": "38", "precio": "1", "imagen": "imagenes/38.jpg" },
+    { "titulo": "39", "precio": "1", "imagen": "imagenes/39.jpg" },
+    { "titulo": "40", "precio": "1", "imagen": "imagenes/40.jpg" },
+    { "titulo": "41", "precio": "1", "imagen": "imagenes/41.jpg" },
+    { "titulo": "42", "precio": "1", "imagen": "imagenes/42.jpg" },
+    { "titulo": "43", "precio": "1", "imagen": "imagenes/43.jpg" },
+    { "titulo": "44", "precio": "1", "imagen": "imagenes/44.jpg" },
+    { "titulo": "45", "precio": "1", "imagen": "imagenes/45.jpg" },
+    { "titulo": "46", "precio": "1", "imagen": "imagenes/46.jpg" },
+    { "titulo": "47", "precio": "1", "imagen": "imagenes/47.jpg" },
+    { "titulo": "48", "precio": "1", "imagen": "imagenes/48.jpg" },
+    { "titulo": "49", "precio": "1", "imagen": "imagenes/49.jpg" },
+    { "titulo": "50", "precio": "1", "imagen": "imagenes/50.jpg" },
+    { "titulo": "51", "precio": "1", "imagen": "imagenes/51.jpg" },
+    { "titulo": "52", "precio": "1", "imagen": "imagenes/52.jpg" },
+    { "titulo": "53", "precio": "1", "imagen": "imagenes/53.jpg" },
+    { "titulo": "54", "precio": "1", "imagen": "imagenes/54.jpg" },
+    { "titulo": "55", "precio": "1", "imagen": "imagenes/55.jpg" },
+    { "titulo": "56", "precio": "1", "imagen": "imagenes/56.jpg" }
   ]
 }
