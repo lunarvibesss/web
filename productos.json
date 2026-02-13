@@ -2,12 +2,12 @@
   "productos": [
     {
       "titulo": "1",
-      "precio": "1",
+      "precio": "1,50",
       "imagen": "imagenes/1.jpg"
     },
     {
       "titulo": "2",
-      "precio": "1,50",
+      "precio": "1",
       "imagen": "imagenes/2.jpg"
     },
     {
@@ -73,8 +73,8 @@
     { "titulo": "34", "precio": "1", "imagen": "imagenes/34.jpg" },
     { "titulo": "35", "precio": "1", "imagen": "imagenes/35.jpg" },
     { "titulo": "36", "precio": "1", "imagen": "imagenes/36.jpg" },
-    { "titulo": "37", "precio": "1", "imagen": "imagenes/37.jpg" },
-    { "titulo": "38", "precio": "1", "imagen": "imagenes/38.jpg" },
+    { "titulo": "37", "precio": "1,50", "imagen": "imagenes/37.jpg" },
+    { "titulo": "38", "precio": "1,50", "imagen": "imagenes/38.jpg" },
     { "titulo": "39", "precio": "1", "imagen": "imagenes/39.jpg" },
     { "titulo": "40", "precio": "1", "imagen": "imagenes/40.jpg" },
     { "titulo": "41", "precio": "1", "imagen": "imagenes/41.jpg" },
@@ -85,8 +85,8 @@
     { "titulo": "46", "precio": "1", "imagen": "imagenes/46.jpg" },
     { "titulo": "47", "precio": "1", "imagen": "imagenes/47.jpg" },
     { "titulo": "48", "precio": "1", "imagen": "imagenes/48.jpg" },
-    { "titulo": "49", "precio": "1", "imagen": "imagenes/49.jpg" },
-    { "titulo": "50", "precio": "1", "imagen": "imagenes/50.jpg" },
+    { "titulo": "49", "precio": "1,50", "imagen": "imagenes/49.jpg" },
+    { "titulo": "50", "precio": "1,50", "imagen": "imagenes/50.jpg" },
     { "titulo": "51", "precio": "1", "imagen": "imagenes/51.jpg" },
     { "titulo": "52", "precio": "1", "imagen": "imagenes/52.jpg" },
     { "titulo": "53", "precio": "1", "imagen": "imagenes/53.jpg" },
