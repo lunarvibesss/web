@@ -92,6 +92,9 @@
     { "titulo": "53", "precio": "1", "imagen": "imagenes/53.jpg" },
     { "titulo": "54", "precio": "1", "imagen": "imagenes/54.jpg" },
     { "titulo": "55", "precio": "1", "imagen": "imagenes/55.jpg" },
-    { "titulo": "56", "precio": "1", "imagen": "imagenes/56.jpg" }
+    { "titulo": "56", "precio": "1", "imagen": "imagenes/56.jpg" },
+    { "titulo": "57", "precio": "1", "imagen": "imagenes/57.jpg" },
+    { "titulo": "58", "precio": "1", "imagen": "imagenes/58.jpg" },
+    { "titulo": "59", "precio": "1", "imagen": "imagenes/59.jpg" }
   ]
 }
